@@ -10,9 +10,9 @@ The main objective is to identify patterns and explore the relationship between 
 
 ## Team Members
 
-- Marios Karampetsos
-- Nikos Papadopoulos
 - Angelos Papadakis
+- Nikos Papadopoulos
+- Marios Karampetsos
 
 ## Dataset
 
